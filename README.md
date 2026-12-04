@@ -4,10 +4,10 @@
   </a>
 </p>
 
-<p align="center"><b>Click the banner to press start.</b></p>
+<p align="center"><b>Click to start.</b></p>
 
 <p align="center">
-  I take AI research papers and turn them into small experiments you can run.<br>
+  ======>>>ON a QuEsT.<br>
   Latest: <a href="https://woletee.github.io/blog/can-ai-learn-to-sleep/">Can AI learn to sleep?</a> (<a href="https://github.com/woletee/can-ai-learn-to-sleep">code</a>)
 </p>
 
